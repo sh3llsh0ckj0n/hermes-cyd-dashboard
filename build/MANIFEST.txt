@@ -1,0 +1,25 @@
+Artifact: FNK0103 Hermes Homelab Dashboard demo firmware
+Target: Freenove FNK0103 3.2-inch 240x320 ST7789, ESP32-WROOM-32E
+FQBN: esp32:esp32:esp32 (ESP32 Dev Module)
+ESP32 Arduino core: 3.2.0
+TFT_eSPI: Freenove supplied 2.5.43
+Freenove source commit: 503aa2fc0d5785231e62e14671941a057ad8794d
+Mode: DEMO_MODE=true (no Wi-Fi credentials)
+
+Build output:
+- Program storage: 962614 bytes / 1310720 (73%)
+- Global variables: 46824 bytes / 327680 (14%)
+
+SHA-256:
+8c0c3bb2424cab56e5df6dbad57b9d06bd049fcdebc6eb481045088d62bfe069  FNK0103_Hermes_Dashboard.ino.bin
+62983bebd19a3f43bb5a4f9071c3b8ba80f1e2aff484cfc5f690352cf7f8ecaa  FNK0103_Hermes_Dashboard.ino.bootloader.bin
+f3586c392e90a34d0d76eaaef9a266c9f7176252f982463b38fbb895cae96fad  FNK0103_Hermes_Dashboard.ino.merged.bin
+148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1  FNK0103_Hermes_Dashboard.ino.partitions.bin
+
+Verification:
+- status_model_test: PASS
+- status_json_test: PASS
+- Arduino compile: PASS
+- Physical upload/display/touch: NOT YET CHECKED
+
+Note: Arduino emitted warnings inside Freenove's supplied TFT_eSPI library, but compilation completed successfully. No project-source errors were reported.

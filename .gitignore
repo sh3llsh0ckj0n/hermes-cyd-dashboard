@@ -1,0 +1,16 @@
+# Local credential-bearing config (see config.example.h)
+firmware/FNK0103_Hermes_Dashboard/config.h
+
+# Build output: regenerable, and .elf/.map are ~30 MB
+build/*
+!build/MANIFEST.txt
+
+# Host test binaries
+tests/*_test
+tests/*.exe
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
